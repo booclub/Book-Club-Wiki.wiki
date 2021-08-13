@@ -1,3 +1,3 @@
-# Книжный Клуб "Radiochan".
+# Книжный Клуб "Radiochan"
 
 [[FAQ]]
