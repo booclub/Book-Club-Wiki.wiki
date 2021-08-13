@@ -69,4 +69,10 @@ A) Во-первых, часто бывает, что пока не начнеш
 
 A) Этот вопрос обсуждаемый и зависит от участников. Если вас что-то не устраивает, обратитесь к ведущему с предложением. Это не значит, что из-за вас все перенесут, но компромисс возможен.
 
- ![[book_club_girl.png]]
+ ![[Images/book_club_girl.png]]
+
+[Book Club Girl](Images/book_club_girl.png)
+
+![](https://github.com/booclub/Book-Club-Wiki/blob/4b546e9c70a2459574336c436fe4072e5b6c4916/Images/book_club_girl.png)
+
+[[images/book_club_girl.png]]
