@@ -1,3 +1,3 @@
-Welcome to the Book-Club-Wiki wiki!
+Книжный Клуб "Radiochan".
 
 [[FAQ]]
